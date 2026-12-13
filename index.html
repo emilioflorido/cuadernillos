@@ -1,0 +1,559 @@
+<!DOCTYPE html>
+<html lang="es" dir="ltr" id="html-tag">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NautaCare | Premium Yacht Detailing Costa del Sol</title>
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.2/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&family=Noto+Kufi+Arabic:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top shadow-sm" id="mainNav">
+    <div class="container-xl">
+        <a class="navbar-brand fw-bold fs-3" href="#home">
+            NAUTA<span class="text-primary-custom">CARE</span>
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMain">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarMain">
+            <ul class="navbar-nav ms-auto align-items-lg-center fw-medium">
+                <li class="nav-item"><a class="nav-link" href="#home" data-i18n="nav.home">Inicio</a></li>
+                <li class="nav-item"><a class="nav-link" href="#services" data-i18n="nav.services">Servicios</a></li>
+                <li class="nav-item"><a class="nav-link" href="#process" data-i18n="nav.process">Proceso</a></li>
+                <li class="nav-item"><a class="nav-link" href="#fleet" data-i18n="nav.fleet">Flota</a></li>
+                <li class="nav-item"><a class="nav-link" href="#about" data-i18n="nav.about">Nosotros</a></li>
+                <li class="nav-item"><a class="nav-link" href="#pricing" data-i18n="nav.pricing">Planes</a></li>
+                <li class="nav-item"><a class="nav-link" href="#contact" data-i18n="nav.contact">Contacto</a></li>
+                
+                <li class="nav-item dropdown ms-lg-3">
+                    <a class="nav-link dropdown-toggle btn btn-outline-light btn-sm px-3 rounded-1" href="#" id="langDropdown" role="button" data-bs-toggle="dropdown">
+                        <i class="fa-solid fa-globe"></i> <span id="currentLang">ES</span>
+                    </a>
+                    <ul class="dropdown-menu dropdown-menu-end shadow-sm border-0">
+                        <li><a class="dropdown-item lang-option" data-lang="es" href="#">🇪🇸 Español</a></li>
+                        <li><a class="dropdown-item lang-option" data-lang="en" href="#">🇬🇧 English</a></li>
+                        <li><a class="dropdown-item lang-option" data-lang="fr" href="#">🇫🇷 Français</a></li>
+                        <li><a class="dropdown-item lang-option" data-lang="de" href="#">🇩🇪 Deutsch</a></li>
+                        <li><a class="dropdown-item lang-option" data-lang="ru" href="#">🇷🇺 Русский</a></li>
+                        <li><a class="dropdown-item lang-option" data-lang="ar" href="#">🇦🇪 العربية</a></li>
+                    </ul>
+                </li>
+                <li class="nav-item ms-lg-3 mt-3 mt-lg-0">
+                    <a class="btn btn-primary-custom fw-bold rounded-1 px-4" href="#contact" data-i18n="nav.quote">Presupuesto</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<section id="home" class="hero-section d-flex align-items-center">
+    <div class="container-xl">
+        <div class="row">
+            <div class="col-lg-9" data-aos="fade-up">
+                <span class="badge bg-primary-custom mb-3 py-2 px-3 fw-semibold rounded-1 text-uppercase" data-i18n="hero.tag">Premium Yacht Care · Costa del Sol</span>
+                <h1 class="display-3 fw-bold text-white mb-4">
+                    <span class="d-block" data-i18n="hero.line1">El lujo</span>
+                    <span class="d-block text-primary-custom" data-i18n="hero.line2">merece</span>
+                    <span class="d-block" data-i18n="hero.line3">perfección.</span>
+                </h1>
+                <p class="lead text-light mb-5 fs-5 w-75" data-i18n="hero.subtitle">
+                    Limpieza integral y mantenimiento premium para su embarcación. Más de 20 servicios especializados con estándares internacionales.
+                </p>
+                <div class="d-flex gap-3 flex-wrap">
+                    <a href="#services" class="btn btn-primary-custom btn-lg rounded-1 fw-bold px-4" data-i18n="hero.cta1">Descubrir servicios</a>
+                    <a href="#contact" class="btn btn-outline-light btn-lg rounded-1 fw-bold px-4" data-i18n="hero.cta2">Presupuesto sin compromiso</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="bg-dark text-white py-4 border-bottom border-secondary">
+    <div class="container-xl">
+        <div class="row g-4 text-center">
+            <div class="col-6 col-md-3"><i class="bi bi-patch-check-fill text-primary-custom fs-3 mb-2 d-block"></i><span class="fw-medium small text-uppercase" data-i18n="values.v1">Productos biodegradables</span></div>
+            <div class="col-6 col-md-3"><i class="bi bi-shield-fill-check text-primary-custom fs-3 mb-2 d-block"></i><span class="fw-medium small text-uppercase" data-i18n="values.v2">Equipo asegurado</span></div>
+            <div class="col-6 col-md-3"><i class="bi bi-droplet-fill text-primary-custom fs-3 mb-2 d-block"></i><span class="fw-medium small text-uppercase" data-i18n="values.v3">Tecnología ecológica</span></div>
+            <div class="col-6 col-md-3"><i class="bi bi-clock-history text-primary-custom fs-3 mb-2 d-block"></i><span class="fw-medium small text-uppercase" data-i18n="values.v4">Disponibilidad 24/7</span></div>
+        </div>
+    </div>
+</section>
+
+<section id="services" class="py-5 bg-light">
+    <div class="container-xl py-5">
+        <div class="text-center mb-5" data-aos="fade-up">
+            <h2 class="fw-bold display-5" data-i18n="services.title1">Cuidado integral, sin compromisos.</h2>
+            <div class="title-divider mx-auto"></div>
+            <p class="text-muted mt-3" data-i18n="services.intro">Desde la limpieza exterior más exigente hasta la asistencia técnica especializada.</p>
+        </div>
+
+        <div class="row g-4">
+            <div class="col-md-6 col-lg-4" data-aos="fade-up">
+                <div class="card h-100 p-4 border-0 rounded-1 shadow-sm service-card">
+                    <div class="text-muted fw-bold small mb-2">01</div>
+                    <i class="bi bi-droplet fs-1 text-primary-custom mb-3"></i>
+                    <h4 class="fw-bold h5" data-i18n="services.s1.title">Limpieza exterior premium</h4>
+                    <p class="text-muted small mb-0" data-i18n="services.s1.desc">Lavado completo de cascos, cubiertas y superestructuras con productos de grado marino.</p>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="50">
+                <div class="card h-100 p-4 border-0 rounded-1 shadow-sm service-card">
+                    <div class="text-muted fw-bold small mb-2">02</div>
+                    <i class="bi bi-house-heart fs-1 text-primary-custom mb-3"></i>
+                    <h4 class="fw-bold h5" data-i18n="services.s2.title">Limpieza interior integral</h4>
+                    <p class="text-muted small mb-0" data-i18n="services.s2.desc">Camarotes, baños, galleys. Hidrolimpieza de tapicerías y desinfección con ozono.</p>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="100">
+                <div class="card h-100 p-4 border-0 rounded-1 shadow-sm service-card">
+                    <div class="text-muted fw-bold small mb-2">03</div>
+                    <i class="bi bi-stars fs-1 text-primary-custom mb-3"></i>
+                    <h4 class="fw-bold h5" data-i18n="services.s3.title">Pulido y encerado</h4>
+                    <p class="text-muted small mb-0" data-i18n="services.s3.desc">Pulido profesional del gelcoat. Encerado premium que restablece el brillo original.</p>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-4" data-aos="fade-up">
+                <div class="card h-100 p-4 border-0 rounded-1 shadow-sm service-card">
+                    <div class="text-muted fw-bold small mb-2">04</div>
+                    <i class="bi bi-tree fs-1 text-primary-custom mb-3"></i>
+                    <h4 class="fw-bold h5" data-i18n="services.s4.title">Tratamiento de teca</h4>
+                    <p class="text-muted small mb-0" data-i18n="services.s4.desc">Limpieza, lijado, abrillantado y sellado de cubiertas de teca. Protección UV.</p>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="50">
+                <div class="card h-100 p-4 border-0 rounded-1 shadow-sm service-card">
+                    <div class="text-muted fw-bold small mb-2">05</div>
+                    <i class="bi bi-gem fs-1 text-primary-custom mb-3"></i>
+                    <h4 class="fw-bold h5" data-i18n="services.s5.title">Pulido de metales e inox</h4>
+                    <p class="text-muted small mb-0" data-i18n="services.s5.desc">Pulido manual de acero inoxidable y aluminio. Protección anticorrosión.</p>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="100">
+                <div class="card h-100 p-4 border-0 rounded-1 shadow-sm service-card">
+                    <div class="text-muted fw-bold small mb-2">06</div>
+                    <i class="bi bi-shield-check fs-1 text-primary-custom mb-3"></i>
+                    <h4 class="fw-bold h5" data-i18n="services.s6.title">Recubrimiento cerámico</h4>
+                    <p class="text-muted small mb-0" data-i18n="services.s6.desc">Coating cerámico profesional con protección UV y acabado hidrofóbico.</p>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-4" data-aos="fade-up">
+                <div class="card h-100 p-4 border-0 rounded-1 shadow-sm service-card">
+                    <div class="text-muted fw-bold small mb-2">07</div>
+                    <i class="bi bi-water fs-1 text-primary-custom mb-3"></i>
+                    <h4 class="fw-bold h5" data-i18n="services.s7.title">Limpieza de obra viva</h4>
+                    <p class="text-muted small mb-0" data-i18n="services.s7.desc">Limpieza submarina, inspección de hélices y aplicación de antifouling.</p>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="50">
+                <div class="card h-100 p-4 border-0 rounded-1 shadow-sm service-card">
+                    <div class="text-muted fw-bold small mb-2">08</div>
+                    <i class="bi bi-wind fs-1 text-primary-custom mb-3"></i>
+                    <h4 class="fw-bold h5" data-i18n="services.s8.title">Desinfección con ozono</h4>
+                    <p class="text-muted small mb-0" data-i18n="services.s8.desc">Tratamiento antibacteriano en interiores. Eliminación de olores y moho.</p>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="100">
+                <div class="card h-100 p-4 border-0 rounded-1 shadow-sm service-card">
+                    <div class="text-muted fw-bold small mb-2">09</div>
+                    <i class="bi bi-droplet-half fs-1 text-primary-custom mb-3"></i>
+                    <h4 class="fw-bold h5" data-i18n="services.s9.title">Achique y sentinas</h4>
+                    <p class="text-muted small mb-0" data-i18n="services.s9.desc">Limpieza y secado de sentinas. Eliminación de aceites y residuos.</p>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-4" data-aos="fade-up">
+                <div class="card h-100 p-4 border-0 rounded-1 shadow-sm service-card">
+                    <div class="text-muted fw-bold small mb-2">10</div>
+                    <i class="bi bi-eye fs-1 text-primary-custom mb-3"></i>
+                    <h4 class="fw-bold h5" data-i18n="services.s10.title">Vigilancia en temporales</h4>
+                    <p class="text-muted small mb-0" data-i18n="services.s10.desc">Inspección de amarres y defensas. Aviso inmediato ante incidencias.</p>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="50">
+                <div class="card h-100 p-4 border-0 rounded-1 shadow-sm service-card">
+                    <div class="text-muted fw-bold small mb-2">11</div>
+                    <i class="bi bi-tools fs-1 text-primary-custom mb-3"></i>
+                    <h4 class="fw-bold h5" data-i18n="services.s11.title">Mantenimiento mecánico</h4>
+                    <p class="text-muted small mb-0" data-i18n="services.s11.desc">Arranque de motores, revisión de sistemas y coordinación técnica.</p>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="100">
+                <div class="card h-100 p-4 border-0 rounded-1 shadow-sm service-card">
+                    <div class="text-muted fw-bold small mb-2">12</div>
+                    <i class="bi bi-lightning-charge fs-1 text-primary-custom mb-3"></i>
+                    <h4 class="fw-bold h5" data-i18n="services.s12.title">Electrónica marina</h4>
+                    <p class="text-muted small mb-0" data-i18n="services.s12.desc">Reparación de sistemas eléctricos, radares, GPS y baterías.</p>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-4" data-aos="fade-up">
+                <div class="card h-100 p-4 border-0 rounded-1 shadow-sm service-card">
+                    <div class="text-muted fw-bold small mb-2">13</div>
+                    <i class="bi bi-palette fs-1 text-primary-custom mb-3"></i>
+                    <h4 class="fw-bold h5" data-i18n="services.s13.title">Pintura y gelcoat</h4>
+                    <p class="text-muted small mb-0" data-i18n="services.s13.desc">Reparación de golpes y arañazos. Pintura total o parcial.</p>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="50">
+                <div class="card h-100 p-4 border-0 rounded-1 shadow-sm service-card">
+                    <div class="text-muted fw-bold small mb-2">14</div>
+                    <i class="bi bi-basket fs-1 text-primary-custom mb-3"></i>
+                    <h4 class="fw-bold h5" data-i18n="services.s14.title">Lavandería a bordo</h4>
+                    <p class="text-muted small mb-0" data-i18n="services.s14.desc">Recogida, lavado y colocación de textiles. Servicio exprés.</p>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="100">
+                <div class="card h-100 p-4 border-0 rounded-1 shadow-sm service-card">
+                    <div class="text-muted fw-bold small mb-2">15</div>
+                    <i class="bi bi-snow fs-1 text-primary-custom mb-3"></i>
+                    <h4 class="fw-bold h5" data-i18n="services.s15.title">Invernaje integral</h4>
+                    <p class="text-muted small mb-0" data-i18n="services.s15.desc">Protección para meses fríos, fundas a medida y conservación.</p>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-4" data-aos="fade-up">
+                <div class="card h-100 p-4 border-0 rounded-1 shadow-sm service-card">
+                    <div class="text-muted fw-bold small mb-2">16</div>
+                    <i class="bi bi-bag-check fs-1 text-primary-custom mb-3"></i>
+                    <h4 class="fw-bold h5" data-i18n="services.s16.title">Concierge náutico</h4>
+                    <p class="text-muted small mb-0" data-i18n="services.s16.desc">Aprovisionamiento, reserva de atraques y gestión de trámites.</p>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="50">
+                <div class="card h-100 p-4 border-0 rounded-1 shadow-sm service-card">
+                    <div class="text-muted fw-bold small mb-2">17</div>
+                    <i class="bi bi-life-preserver fs-1 text-primary-custom mb-3"></i>
+                    <h4 class="fw-bold h5" data-i18n="services.s17.title">Cabuyería a medida</h4>
+                    <p class="text-muted small mb-0" data-i18n="services.s17.desc">Confección de amarres y líneas de fondeo personalizadas.</p>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="100">
+                <div class="card h-100 p-4 border-0 rounded-1 shadow-sm service-card">
+                    <div class="text-muted fw-bold small mb-2">18</div>
+                    <i class="bi bi-columns-gap fs-1 text-primary-custom mb-3"></i>
+                    <h4 class="fw-bold h5" data-i18n="services.s18.title">Tapicería naval</h4>
+                    <p class="text-muted small mb-0" data-i18n="services.s18.desc">Confección de biminis, toldos y reparación de interiores.</p>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-6" data-aos="fade-up">
+                <div class="card h-100 p-4 border-0 rounded-1 shadow-sm service-card">
+                    <div class="text-muted fw-bold small mb-2">19</div>
+                    <i class="bi bi-compass fs-1 text-primary-custom mb-3"></i>
+                    <h4 class="fw-bold h5" data-i18n="services.s19.title">Capitanía y traslados</h4>
+                    <p class="text-muted small mb-0" data-i18n="services.s19.desc">Capitán profesional para traslados, pruebas de mar y movimientos.</p>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-6" data-aos="fade-up" data-aos-delay="50">
+                <div class="card h-100 p-4 border-0 rounded-1 shadow-lg bg-dark text-white service-card signature-card">
+                    <div class="d-flex justify-content-between">
+                        <div class="text-primary-custom fw-bold small mb-2">20</div>
+                        <span class="badge bg-primary-custom rounded-1" data-i18n="services.s20.badge">Premium</span>
+                    </div>
+                    <i class="bi bi-award fs-1 text-primary-custom mb-3"></i>
+                    <h4 class="fw-bold h5 text-white" data-i18n="services.s20.title">Plan NautaCare Signature</h4>
+                    <p class="text-light opacity-75 small mb-0" data-i18n="services.s20.desc">Paquete todo incluido: limpieza semanal, mantenimiento integral, concierge y prioridad absoluta.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="process" class="py-5 bg-dark text-white">
+    <div class="container-xl py-5">
+        <div class="text-center mb-5" data-aos="fade-up">
+            <h2 class="fw-bold display-5 text-white" data-i18n="process.title1">Metodología Impecable</h2>
+            <div class="title-divider mx-auto"></div>
+        </div>
+        <div class="row g-4 text-center">
+            <div class="col-md-3" data-aos="fade-up" data-aos-delay="0">
+                <div class="display-4 fw-bold text-primary-custom mb-3">01</div>
+                <h4 class="fw-bold h5" data-i18n="process.p1.title">Diagnóstico</h4>
+                <p class="text-light opacity-75 small" data-i18n="process.p1.desc">Inspección en puerto del estado de su embarcación y propuesta detallada.</p>
+            </div>
+            <div class="col-md-3" data-aos="fade-up" data-aos-delay="100">
+                <div class="display-4 fw-bold text-primary-custom mb-3">02</div>
+                <h4 class="fw-bold h5" data-i18n="process.p2.title">Planificación</h4>
+                <p class="text-light opacity-75 small" data-i18n="process.p2.desc">Diseño de un plan a medida, adaptado al uso y eslora.</p>
+            </div>
+            <div class="col-md-3" data-aos="fade-up" data-aos-delay="200">
+                <div class="display-4 fw-bold text-primary-custom mb-3">03</div>
+                <h4 class="fw-bold h5" data-i18n="process.p3.title">Ejecución</h4>
+                <p class="text-light opacity-75 small" data-i18n="process.p3.desc">Equipo uniformado, herramientas profesionales y discreción.</p>
+            </div>
+            <div class="col-md-3" data-aos="fade-up" data-aos-delay="300">
+                <div class="display-4 fw-bold text-primary-custom mb-3">04</div>
+                <h4 class="fw-bold h5" data-i18n="process.p4.title">Reporte</h4>
+                <p class="text-light opacity-75 small" data-i18n="process.p4.desc">Fotoinforme tras cada servicio y supervisión de calidad.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="fleet" class="py-5 bg-white">
+    <div class="container-xl py-5">
+        <div class="row align-items-center g-5">
+            <div class="col-lg-5" data-aos="fade-right">
+                <h2 class="fw-bold display-5" data-i18n="fleet.title1">Toda la Costa del Sol.</h2>
+                <div class="title-divider-left"></div>
+                <p class="text-muted mt-4 mb-4" data-i18n="fleet.desc">Operamos en los principales puertos deportivos del sur de España. Desde embarcaciones de recreo hasta superyates.</p>
+                <a href="#contact" class="btn btn-primary-custom rounded-1 fw-bold px-4" data-i18n="fleet.cta">Solicitar cobertura</a>
+            </div>
+            <div class="col-lg-7" data-aos="fade-left">
+                <div class="row g-3 text-center fw-semibold">
+                    <div class="col-6 col-md-4"><div class="p-3 border rounded-1 bg-light"><i class="bi bi-geo-alt-fill text-primary-custom me-2"></i> Puerto Banús</div></div>
+                    <div class="col-6 col-md-4"><div class="p-3 border rounded-1 bg-light"><i class="bi bi-geo-alt-fill text-primary-custom me-2"></i> Marbella</div></div>
+                    <div class="col-6 col-md-4"><div class="p-3 border rounded-1 bg-light"><i class="bi bi-geo-alt-fill text-primary-custom me-2"></i> Estepona</div></div>
+                    <div class="col-6 col-md-4"><div class="p-3 border rounded-1 bg-light"><i class="bi bi-geo-alt-fill text-primary-custom me-2"></i> Sotogrande</div></div>
+                    <div class="col-6 col-md-4"><div class="p-3 border rounded-1 bg-light"><i class="bi bi-geo-alt-fill text-primary-custom me-2"></i> Málaga</div></div>
+                    <div class="col-6 col-md-4"><div class="p-3 border rounded-1 bg-dark text-white"><i class="bi bi-plus-circle-fill me-2 text-primary-custom"></i> <span data-i18n="fleet.more">Consultar más</span></div></div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="about" class="py-5 bg-light">
+    <div class="container-xl py-5">
+        <div class="row align-items-center g-5">
+            <div class="col-lg-6" data-aos="fade-right">
+                <div class="p-5 bg-dark text-white rounded-1 shadow-lg position-relative">
+                    <i class="bi bi-quote display-1 text-primary-custom position-absolute top-0 start-0 ms-4 mt-2 opacity-50"></i>
+                    <h3 class="fw-bold fst-italic mb-4 position-relative z-1" data-i18n="about.quote">"Cada embarcación cuenta una historia. Nosotros nos encargamos de que siga brillando."</h3>
+                    <div class="mt-4 border-top border-secondary pt-3">
+                        <strong class="d-block text-primary-custom fs-5">Álvaro Martín Florido</strong>
+                        <span class="small text-uppercase tracking-wide" data-i18n="about.ceo">CEO & Fundador</span>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-6" data-aos="fade-left">
+                <h2 class="fw-bold display-5" data-i18n="about.title1">Pasión por el mar, obsesión por el detalle.</h2>
+                <div class="title-divider-left"></div>
+                <p class="text-muted mt-4" data-i18n="about.p1">NautaCare nace de la pasión por el mar y la exigencia de quienes saben que un yate no es solo una embarcación: es patrimonio, es refugio, es estilo de vida.</p>
+                <ul class="list-unstyled mt-4 text-dark fw-medium">
+                    <li class="mb-3"><i class="bi bi-check-circle-fill text-primary-custom me-2"></i> <span data-i18n="about.f1">Personal formado y asegurado</span></li>
+                    <li class="mb-3"><i class="bi bi-check-circle-fill text-primary-custom me-2"></i> <span data-i18n="about.f2">Productos biodegradables</span></li>
+                    <li class="mb-3"><i class="bi bi-check-circle-fill text-primary-custom me-2"></i> <span data-i18n="about.f3">Reporting digital de servicios</span></li>
+                    <li class="mb-3"><i class="bi bi-check-circle-fill text-primary-custom me-2"></i> <span data-i18n="about.f4">Atención multilingüe</span></li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="pricing" class="py-5 bg-white border-top">
+    <div class="container-xl py-5">
+        <div class="text-center mb-5" data-aos="fade-up">
+            <h2 class="fw-bold display-5" data-i18n="pricing.title1">Planes a su medida</h2>
+            <div class="title-divider mx-auto"></div>
+            <p class="text-muted mt-3" data-i18n="pricing.intro">Tres niveles de servicio diseñados para cubrir desde el uso ocasional hasta la exigencia de superyates.</p>
+        </div>
+        <div class="row g-4 justify-content-center">
+            <div class="col-md-6 col-lg-4" data-aos="fade-up">
+                <div class="card h-100 p-4 border-1 rounded-1 shadow-sm">
+                    <h3 class="fw-bold text-dark" data-i18n="pricing.t1.name">Essentials</h3>
+                    <p class="text-muted small mb-4" data-i18n="pricing.t1.desc">Ideal para embarcaciones hasta 30 pies de uso ocasional.</p>
+                    <ul class="list-unstyled mb-4 flex-grow-1">
+                        <li class="mb-2"><i class="bi bi-check text-primary-custom fw-bold fs-5 me-2"></i><span data-i18n="pricing.t1.f1">2 limpiezas exteriores / mes</span></li>
+                        <li class="mb-2"><i class="bi bi-check text-primary-custom fw-bold fs-5 me-2"></i><span data-i18n="pricing.t1.f2">Limpieza interior mensual</span></li>
+                        <li class="mb-2"><i class="bi bi-check text-primary-custom fw-bold fs-5 me-2"></i><span data-i18n="pricing.t1.f3">Inspección semanal</span></li>
+                    </ul>
+                    <a href="#contact" class="btn btn-outline-dark rounded-1 fw-bold w-100" data-i18n="pricing.cta">Presupuesto</a>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="100">
+                <div class="card h-100 p-4 border-2 border-primary rounded-1 shadow-lg position-relative">
+                    <span class="badge bg-primary-custom position-absolute top-0 start-50 translate-middle py-2 px-3" data-i18n="pricing.t2.tag">Más contratado</span>
+                    <h3 class="fw-bold text-dark mt-2" data-i18n="pricing.t2.name">Premium</h3>
+                    <p class="text-muted small mb-4" data-i18n="pricing.t2.desc">Para embarcaciones de 31 a 52 pies con uso frecuente.</p>
+                    <ul class="list-unstyled mb-4 flex-grow-1">
+                        <li class="mb-2"><i class="bi bi-check text-primary-custom fw-bold fs-5 me-2"></i><span data-i18n="pricing.t2.f1">4 limpiezas exteriores / semana</span></li>
+                        <li class="mb-2"><i class="bi bi-check text-primary-custom fw-bold fs-5 me-2"></i><span data-i18n="pricing.t2.f2">Limpieza interior quincenal</span></li>
+                        <li class="mb-2"><i class="bi bi-check text-primary-custom fw-bold fs-5 me-2"></i><span data-i18n="pricing.t2.f3">Vigilancia en temporales</span></li>
+                        <li class="mb-2"><i class="bi bi-check text-primary-custom fw-bold fs-5 me-2"></i><span data-i18n="pricing.t2.f4">Arranque de motores</span></li>
+                    </ul>
+                    <a href="#contact" class="btn btn-primary-custom rounded-1 fw-bold w-100" data-i18n="pricing.cta">Presupuesto</a>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="200">
+                <div class="card h-100 p-4 border-0 bg-dark text-white rounded-1 shadow-sm">
+                    <h3 class="fw-bold text-white" data-i18n="pricing.t3.name">Signature</h3>
+                    <p class="text-light opacity-75 small mb-4" data-i18n="pricing.t3.desc">Servicio all-inclusive para superyates.</p>
+                    <ul class="list-unstyled mb-4 flex-grow-1 text-light">
+                        <li class="mb-2"><i class="bi bi-check text-primary-custom fw-bold fs-5 me-2"></i><span data-i18n="pricing.t3.f1">6 limpiezas exteriores / semana</span></li>
+                        <li class="mb-2"><i class="bi bi-check text-primary-custom fw-bold fs-5 me-2"></i><span data-i18n="pricing.t3.f2">Limpieza interior semanal</span></li>
+                        <li class="mb-2"><i class="bi bi-check text-primary-custom fw-bold fs-5 me-2"></i><span data-i18n="pricing.t3.f3">Vigilancia 24/7</span></li>
+                        <li class="mb-2"><i class="bi bi-check text-primary-custom fw-bold fs-5 me-2"></i><span data-i18n="pricing.t3.f4">Tratamiento cerámico anual</span></li>
+                        <li class="mb-2"><i class="bi bi-check text-primary-custom fw-bold fs-5 me-2"></i><span data-i18n="pricing.t3.f6">Capitán bajo demanda</span></li>
+                    </ul>
+                    <a href="#contact" class="btn btn-outline-light rounded-1 fw-bold w-100" data-i18n="pricing.cta">Presupuesto</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="testimonials" class="py-5 bg-light">
+    <div class="container-xl py-5">
+        <div class="text-center mb-5" data-aos="fade-up">
+            <h2 class="fw-bold display-5" data-i18n="testimonials.title1">Quienes han confiado, repiten.</h2>
+            <div class="title-divider mx-auto"></div>
+        </div>
+        <div class="row g-4">
+            <div class="col-md-4" data-aos="fade-up">
+                <div class="card p-4 border-0 shadow-sm rounded-1 h-100">
+                    <div class="text-primary-custom mb-3"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></div>
+                    <p class="fst-italic text-muted mb-4" data-i18n="testimonials.t1.text">"Profesionalidad absoluta. Mi yate en Puerto Banús siempre impecable, incluso en los meses de más uso. El reporting digital es un lujo."</p>
+                    <div class="mt-auto">
+                        <strong class="d-block text-dark">Carlos R.</strong>
+                        <span class="small text-muted" data-i18n="testimonials.t1.role">Armador · Puerto Banús</span>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4" data-aos="fade-up" data-aos-delay="100">
+                <div class="card p-4 border-0 shadow-sm rounded-1 h-100">
+                    <div class="text-primary-custom mb-3"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></div>
+                    <p class="fst-italic text-muted mb-4" data-i18n="testimonials.t2.text">"Por fin una empresa que entiende los estándares de lujo. Equipo multilingüe, productos ecológicos y resultados impecables."</p>
+                    <div class="mt-auto">
+                        <strong class="d-block text-dark">Alexander K.</strong>
+                        <span class="small text-muted" data-i18n="testimonials.t2.role">Propietario · Sotogrande</span>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4" data-aos="fade-up" data-aos-delay="200">
+                <div class="card p-4 border-0 shadow-sm rounded-1 h-100">
+                    <div class="text-primary-custom mb-3"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></div>
+                    <p class="fst-italic text-muted mb-4" data-i18n="testimonials.t3.text">"El plan Signature es lo que necesitaba. Un interlocutor, cero preocupaciones y un barco que parece recién botado."</p>
+                    <div class="mt-auto">
+                        <strong class="d-block text-dark">María L.</strong>
+                        <span class="small text-muted" data-i18n="testimonials.t3.role">Armadora · Marbella</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="contact" class="py-5 bg-dark text-white">
+    <div class="container-xl py-5">
+        <div class="row g-5">
+            <div class="col-lg-5" data-aos="fade-right">
+                <h2 class="fw-bold display-5 text-white mb-3" data-i18n="contact.title1">Hablemos de su embarcación.</h2>
+                <div class="title-divider-left mb-4"></div>
+                <p class="text-light opacity-75 mb-5" data-i18n="contact.intro">Solicite presupuesto sin compromiso. Le responderemos en menos de 24 horas.</p>
+                
+                <div class="d-flex align-items-center mb-4">
+                    <div class="bg-primary-custom rounded-circle p-3 me-3 text-dark fs-4"><i class="bi bi-telephone-fill"></i></div>
+                    <div>
+                        <div class="text-uppercase small fw-bold text-primary-custom">CEO - Álvaro Martín Florido</div>
+                        <a href="tel:+34681315202" class="text-white fs-4 fw-bold text-decoration-none">+34 681 315 202</a>
+                    </div>
+                </div>
+                <div class="d-flex align-items-center mb-4">
+                    <div class="bg-primary-custom rounded-circle p-3 me-3 text-dark fs-4"><i class="bi bi-envelope-fill"></i></div>
+                    <div>
+                        <div class="text-uppercase small fw-bold text-primary-custom" data-i18n="contact.email">Email</div>
+                        <a href="mailto:info@nautacare.com" class="text-white fs-5 fw-medium text-decoration-none">info@nautacare.com</a>
+                    </div>
+                </div>
+                <div class="d-flex align-items-center mb-4">
+                    <div class="bg-primary-custom rounded-circle p-3 me-3 text-dark fs-4"><i class="bi bi-geo-alt-fill"></i></div>
+                    <div>
+                        <div class="text-uppercase small fw-bold text-primary-custom" data-i18n="contact.base">Base principal</div>
+                        <span class="text-white fs-5 fw-medium">Estepona / Puerto Banús</span>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-7" data-aos="fade-left">
+                <div class="bg-white p-4 p-md-5 rounded-1 text-dark shadow-lg">
+                    <form id="contactForm">
+                        <div class="row g-3">
+                            <div class="col-md-6">
+                                <label class="form-label fw-bold small text-uppercase" data-i18n="form.name">Nombre</label>
+                                <input type="text" class="form-control rounded-1" required>
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label fw-bold small text-uppercase" data-i18n="form.email">Email</label>
+                                <input type="email" class="form-control rounded-1" required>
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label fw-bold small text-uppercase" data-i18n="form.phone">Teléfono</label>
+                                <input type="tel" class="form-control rounded-1">
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label fw-bold small text-uppercase" data-i18n="form.boat">Eslora (pies)</label>
+                                <input type="text" class="form-control rounded-1">
+                            </div>
+                            <div class="col-12">
+                                <label class="form-label fw-bold small text-uppercase" data-i18n="form.service">Servicio de interés</label>
+                                <select class="form-select rounded-1">
+                                    <option data-i18n="form.select">Seleccione un servicio</option>
+                                    <option data-i18n="form.o1">Limpieza puntual</option>
+                                    <option data-i18n="form.o2">Plan Essentials</option>
+                                    <option data-i18n="form.o3">Plan Premium</option>
+                                    <option data-i18n="form.o4">Plan Signature</option>
+                                    <option data-i18n="form.o5">Otro</option>
+                                </select>
+                            </div>
+                            <div class="col-12">
+                                <label class="form-label fw-bold small text-uppercase" data-i18n="form.message">Mensaje</label>
+                                <textarea class="form-control rounded-1" rows="4" required></textarea>
+                            </div>
+                            <div class="col-12 mt-4">
+                                <button type="submit" class="btn btn-primary-custom w-100 py-3 fw-bold rounded-1 text-uppercase tracking-wide" data-i18n="form.submit">Enviar solicitud</button>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer class="bg-black text-white py-5 border-top border-dark">
+    <div class="container-xl">
+        <div class="row g-4">
+            <div class="col-lg-4">
+                <a class="navbar-brand fw-bold fs-3 text-white text-decoration-none d-block mb-3" href="#home">
+                    NAUTA<span class="text-primary-custom">CARE</span>
+                </a>
+                <p class="text-secondary small w-75" data-i18n="footer.tagline">El lujo está en cada detalle. Nosotros cuidamos todos.</p>
+            </div>
+            <div class="col-6 col-md-4">
+                <h6 class="text-uppercase fw-bold text-primary-custom mb-3" data-i18n="footer.nav">Navegación</h6>
+                <ul class="list-unstyled small">
+                    <li class="mb-2"><a href="#services" class="text-secondary text-decoration-none" data-i18n="nav.services">Servicios</a></li>
+                    <li class="mb-2"><a href="#process" class="text-secondary text-decoration-none" data-i18n="nav.process">Proceso</a></li>
+                    <li class="mb-2"><a href="#fleet" class="text-secondary text-decoration-none" data-i18n="nav.fleet">Flota</a></li>
+                </ul>
+            </div>
+            <div class="col-6 col-md-4">
+                <h6 class="text-uppercase fw-bold text-primary-custom mb-3" data-i18n="footer.contact">Contacto</h6>
+                <ul class="list-unstyled small text-secondary">
+                    <li class="mb-2">+34 681 315 202</li>
+                    <li class="mb-2">info@nautacare.com</li>
+                    <li class="mb-2">Costa del Sol, España</li>
+                </ul>
+            </div>
+        </div>
+        <div class="border-top border-secondary mt-4 pt-4 text-center text-secondary small">
+            <p class="mb-0">&copy; 2026 NautaCare. <span data-i18n="footer.rights">Todos los derechos reservados.</span></p>
+        </div>
+    </div>
+</footer>
+
+<a href="https://wa.me/34681315202" class="whatsapp-float bg-success text-white d-flex align-items-center justify-content-center shadow-lg text-decoration-none" target="_blank">
+    <i class="bi bi-whatsapp fs-3"></i>
+</a>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+<script src="js/translations.js"></script>
+<script src="js/main.js"></script>
+
+</body>
+</html>

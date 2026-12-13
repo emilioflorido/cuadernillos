@@ -1,0 +1,147 @@
+/* ============================================
+   NAUTACARE — MODERN BOOTSTRAP STYLESHEET
+   ============================================ */ 
+:root {
+  /* Paleta técnica / Náutica moderna (Estilo PuroYacht) */
+  --color-primary: #1258A3;
+  --color-primary-dark:  #D4AF37;
+  --color-dark: #0a1a2a;
+  --color-darker: #06121e;
+  --font-main: 'Montserrat', sans-serif;
+  --font-arabic: 'Noto Kufi Arabic', sans-serif;
+}
+body {
+  font-family: var(--font-main);
+  color: #333;
+  overflow-x: hidden;
+}
+/* Soporte RTL (Árabe) */
+body.lang-ar, html[dir="rtl"] {
+  font-family: var(--font-arabic);
+  text-align: right;
+}
+html[dir="rtl"] .navbar-brand {
+  margin-right: 0;
+  margin-left: 1rem;
+}
+html[dir="rtl"] .ms-auto {
+  margin-left: 0 !important;
+  margin-right: auto !important;
+}
+html[dir="rtl"] .me-2, html[dir="rtl"] .me-3 {
+  margin-right: 0 !important;
+  margin-left: 1rem !important;
+}
+html[dir="rtl"] .ms-4 {
+  margin-left: 0 !important;
+  margin-right: 1.5rem !important;
+}
+/* Utilidades */
+.text-primary-custom {
+  color: var(--color-primary) !important;
+}
+.bg-primary-custom {
+  background-color: var(--color-primary) !important;
+  color: #fff;
+}
+.tracking-wide {
+  letter-spacing: 1px;
+}
+.btn-primary-custom {
+  background-color: var(--color-primary);
+  border-color: var(--color-primary);
+  color: #fff;
+  transition: all 0.3s ease;
+}
+.btn-primary-custom:hover {
+  background-color: var(--color-primary-dark);
+  border-color: var(--color-primary-dark);
+  color: #fff;
+}
+/* Navbar */
+#mainNav {
+  background-color: var(--color-darker);
+  transition: all 0.3s ease;
+  padding: 1rem 0;
+}
+#mainNav.scrolled {
+  background-color: rgba(6, 18, 30, 0.95);
+  backdrop-filter: blur(10px);
+  padding: 0.5rem 0;
+}
+.nav-link {
+  text-transform: uppercase;
+  font-size: 0.85rem;
+  letter-spacing: 1px;
+  color: rgba(255, 255, 255, 0.8) !important;
+}
+.nav-link:hover {
+  color: var(--color-primary) !important;
+}
+/* Hero */
+.hero-section {
+  height: 100vh;
+  min-height: 600px;
+  background: linear-gradient(rgba(10, 26, 42, 0.8), rgba(10, 26, 42, 0.85)), url('https://images.unsplash.com/photo-1567899378494-47b22a2ae96a?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80') no-repeat center center/cover;
+  position: relative;
+  padding-top: 80px;
+}
+/* Elementos de Diseño */
+.title-divider {
+  width: 60px;
+  height: 4px;
+  background: var(--color-primary);
+  margin-top: 15px;
+}
+.title-divider-left {
+  width: 60px;
+  height: 4px;
+  background: var(--color-primary);
+  margin-top: 15px;
+}
+html[dir="rtl"] .title-divider-left {
+  margin-right: 0;
+  margin-left: auto;
+}
+/* Cards y Servicios */
+.service-card {
+  transition: all 0.3s ease;
+  border-bottom: 3px solid transparent !important;
+}
+.service-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1) !important;
+  border-bottom-color: var(--color-primary) !important;
+}
+.signature-card {
+  border-bottom-color: var(--color-primary) !important;
+}
+/* Formularios */
+.form-control, .form-select {
+  background-color: #f8f9fa;
+  border: 1px solid #dee2e6;
+  padding: 0.8rem 1rem;
+}
+.form-control:focus, .form-select:focus {
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 0.25rem rgba(0, 168, 255, 0.25);
+}
+/* WhatsApp Flotante */
+.whatsapp-float {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  z-index: 999;
+  transition: transform 0.3s ease;
+}
+.whatsapp-float:hover {
+  transform: scale(1.1);
+  color: white;
+}
+html[dir="rtl"] .whatsapp-float {
+  right: auto;
+  left: 30px;
+}
